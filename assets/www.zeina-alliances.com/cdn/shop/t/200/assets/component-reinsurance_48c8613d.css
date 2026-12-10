@@ -1,0 +1,37 @@
+.c-reinsurance {
+  display: flex;
+  align-items: center;
+  flex-direction: row;
+  width: 100%;
+  gap: 1.5rem;
+
+  padding-block: 3rem;
+  border-top: solid 0.1rem rgb(var(--color-border));
+}
+
+.c-reinsurance__slider {
+  flex: 1;
+}
+
+.c-reinsurance__slide.slider__slide {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 1.2rem;
+  font-size: 1.3rem;
+  font-weight: var(--font-body-weight-medium);
+}
+
+.c-reinsurance .slider-counter {
+  margin: 0;
+}
+
+.c-reinsurance .slider-counter__link {
+  padding: 0.3rem;
+}
+
+.c-reinsurance .slider-counter__link--dots .dot {
+  width: 0.4rem;
+  height: 0.4rem;
+}

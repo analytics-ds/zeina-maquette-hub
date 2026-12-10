@@ -1,0 +1,52 @@
+/* Maquette datashake : valeurs de DA.md uniquement (#0c0d1a, #fffbf6, #d9d8c7, #556d83, Canela, Fakt Pro, rayon 5px) */
+.zh-eyebrow{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#556d83;margin:0 0 8px}
+.zeina-lab-title h1{margin:0}
+.zh-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}.zh-actions.center{justify-content:center;margin-top:40px}
+.zh-section{padding:72px 0;border-top:1px solid #d9d8c7}
+.zh-bg{background:#fffbf6}
+.zh-narrow{max-width:860px}
+.zh-h2{font-family:Canela,serif;font-weight:100;font-size:40px;line-height:50px;margin:0 0 24px;color:#0c0d1a}
+.zh-section p{font-size:15px;line-height:24px}
+.zh-section .center,.zh-h2.center{text-align:center}
+.zh-intro{color:#556d83;max-width:760px;margin:-8px auto 32px}
+.zh-mini{font-size:13px!important;color:#556d83;margin-top:16px}
+.zh-table-wrap{overflow-x:auto;border:1px solid #d9d8c7;border-radius:5px;background:#fff}
+.zh-table{width:100%;border-collapse:collapse;font-size:14px;line-height:20px;min-width:640px}
+.zh-table th,.zh-table td{padding:14px 18px;text-align:left;border-bottom:1px solid #d9d8c7;vertical-align:top}
+.zh-table thead th{background:#0c0d1a;color:#fff;font-weight:500}
+.zh-table thead th:nth-child(2){background:#556d83}
+.zh-table tbody th{font-weight:500;width:26%}
+.zh-table td:nth-child(2){font-weight:500}
+.zh-table tr:last-child th,.zh-table tr:last-child td{border-bottom:0}
+.zh-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.zh-card a{display:flex;flex-direction:column;gap:4px;color:#0c0d1a}
+.zh-card img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;background:#fffbf6;border-radius:5px;margin-bottom:10px}
+.zh-card-n{font-weight:500;font-size:14px}.zh-card-t{font-size:13px;color:#556d83}.zh-card-p{font-size:13px}
+.zh-cols{display:grid;grid-template-columns:1fr 1fr;gap:64px}
+.zh-cols a,.zh-narrow a{color:#0c0d1a}
+.zh-services{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.zh-services li{background:#fff;border:1px solid #d9d8c7;border-radius:5px;padding:22px}
+.zh-services strong{display:block;font-weight:500;font-size:15px;margin-bottom:8px}
+.zh-services span{font-size:14px;line-height:20px;color:#556d83}
+.zh-cities{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:13px}.zh-cities a{color:#0c0d1a}
+.zh-tags{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.zh-faq{border-bottom:1px solid #d9d8c7}
+.zh-faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;padding:20px 0}
+.zh-faq summary::-webkit-details-marker{display:none}
+.zh-faq h3{font-size:15px;font-weight:500;margin:0;font-family:"Fakt Pro",sans-serif}
+.zh-faq p{margin:0 0 20px;color:#0c0d1a}
+.zh-faq[open] summary span{transform:rotate(45deg)}
+/* pastilles et légende */
+.zh-pin{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:50%;background:#0c0d1a;color:#fff;font:500 13px/1 "Fakt Pro",sans-serif;box-shadow:0 0 0 3px #fff;flex-shrink:0}
+.zh-pin-js{position:absolute;z-index:60;pointer-events:none}
+.zh-legend{position:fixed;left:16px;bottom:16px;z-index:200;width:380px;max-width:calc(100vw - 32px);background:#fff;border:1px solid #0c0d1a;border-radius:5px;font-family:"Fakt Pro",sans-serif}
+.zh-legend-toggle{all:unset;cursor:pointer;display:flex;justify-content:space-between;width:100%;box-sizing:border-box;padding:12px 16px;font-weight:500;font-size:14px;background:#0c0d1a;color:#fff}
+.zh-legend-toggle span{font-weight:400;opacity:.8}
+.zh-legend ol{list-style:none;margin:0;padding:8px 16px 12px;max-height:55vh;overflow:auto;display:none}
+.zh-legend.is-open ol{display:block}
+.zh-legend li{display:flex;gap:10px;align-items:flex-start;font-size:12.5px;line-height:17px;padding:6px 0;border-bottom:1px solid #d9d8c7}
+.zh-legend li:last-child{border:0}
+.zh-legend .zh-pin{width:22px;height:22px;font-size:11px;box-shadow:none}
+@media (max-width:989px){.zh-grid{grid-template-columns:repeat(2,1fr)}.zh-cols{grid-template-columns:1fr;gap:32px}.zh-services{grid-template-columns:1fr 1fr}}
+@media (max-width:749px){.zh-section{padding:48px 0}.zh-h2{font-size:30px;line-height:36px}.zh-grid{gap:16px}.zh-services{grid-template-columns:1fr}}
+.zeina-lab-title{display:block!important}.zh-eyebrow{margin-bottom:12px}
